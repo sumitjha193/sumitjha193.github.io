@@ -44,7 +44,8 @@
     background:linear-gradient(135deg,var(--yellow),var(--orange) 40%,var(--pink) 70%,var(--purple));
     display:flex;align-items:center;justify-content:center;font-size:7rem;font-weight:800;color:#fff;border:3px solid var(--ink);box-shadow:10px 10px 0 var(--ink);
     animation:blob 9s ease-in-out infinite}
-  .avatar img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+  .avatar{overflow:hidden}
+  .avatar img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
   @keyframes blob{50%{border-radius:58% 42% 45% 55%/52% 58% 42% 48%}}
   .dot{position:absolute;border-radius:50%;opacity:.5;z-index:-1}
 
@@ -157,8 +158,7 @@
         <a href="#contact" class="btn light">Get in touch</a>
       </div>
     </div>
-    <!-- To use your photo: upload photo.jpg to GitHub and replace "SJ" with <img src="photo.jpg" alt="Sumit Kumar Jha"> -->
-    <div class="avatar">SJ</div>
+    <div class="avatar" style="background:#fff"><img src="photo.jpg" alt="Sumit Kumar Jha"></div>
   </div>
 </header>
 
