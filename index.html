@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sumit Jha | Portfolio</title>
-<meta name="description" content="Sumit Jha - work, experience and tools.">
+<title>Sumit Kumar Jha | System Engineer</title>
+<meta name="description" content="Sumit Kumar Jha - System Engineer (L2) with 6+ years in Microsoft 365, Azure / Entra ID, IAM and Windows Server infrastructure.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -111,6 +111,18 @@
     .links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);padding:12px 22px 20px;border-bottom:2px dashed #ffd9c2}
     .links.open{display:flex}
   }
+
+  /* Certifications & awards */
+  .certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+  .cert{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:18px 20px;box-shadow:4px 4px 0 var(--ink);display:flex;gap:14px;align-items:flex-start}
+  .cert .ic{font-size:1.8rem;line-height:1}
+  .cert b{display:block;font-size:1rem}
+  .cert small{color:var(--muted)}
+  .sub{font-size:1.3rem;font-weight:700;margin:40px 0 18px}
+  .strengths{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:36px}
+  .strength{border-radius:20px;padding:20px;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+  .strength h3{font-size:1.05rem;margin-bottom:4px}
+  .strength p{color:var(--muted);font-size:.95rem}
 </style>
 </head>
 <body>
@@ -122,8 +134,9 @@
     <div class="links" onclick="this.classList.remove('open')">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
-      <a href="#tools">Tools</a>
-      <a href="#projects">Work</a>
+      <a href="#tools">Skills</a>
+      <a href="#highlights">Highlights</a>
+      <a href="#certifications">Certifications</a>
       <a href="#contact">Contact</a>
     </div>
   </div>
@@ -136,17 +149,15 @@
   <div class="wrap">
     <div>
       <div class="hello">👋 Hi there, I'm</div>
-      <h1><span>Sumit Jha</span></h1>
-      <!-- EDIT: your job title -->
-      <p class="role">Your Job Title Here</p>
-      <!-- EDIT: one or two lines about you -->
-      <p class="intro">I help teams get things done with the right tools and a friendly attitude. Here you'll find my work, my experience and the tools I use every day.</p>
+      <h1><span>Sumit Kumar Jha</span></h1>
+      <p class="role">System Engineer (L2) · New Delhi, India</p>
+      <p class="intro">I keep businesses running safely in the cloud. For 6+ years I've worked across Identity &amp; Access Management, Microsoft 365, Azure / Entra ID and Windows Server infrastructure: securing users, automating routine work and keeping systems online.</p>
       <div class="btns">
-        <a href="#projects" class="btn primary">See my work</a>
+        <a href="#experience" class="btn primary">See my experience</a>
         <a href="#contact" class="btn light">Get in touch</a>
       </div>
     </div>
-    <!-- To use your photo: upload photo.jpg to GitHub and replace "SJ" with <img src="photo.jpg" alt="Sumit Jha"> -->
+    <!-- To use your photo: upload photo.jpg to GitHub and replace "SJ" with <img src="photo.jpg" alt="Sumit Kumar Jha"> -->
     <div class="avatar">SJ</div>
   </div>
 </header>
@@ -156,14 +167,12 @@
   <div class="wrap">
     <span class="tag" style="background:#ffe0ea;color:var(--pink)">About me</span>
     <h2>A little about me</h2>
-    <!-- EDIT: write a short paragraph about yourself -->
-    <p class="about-text">Write a few lines about yourself here: what you do, what you are good at, the kind of work you enjoy, and what you are looking for next.</p>
+    <p class="about-text">I'm a System Engineer who enjoys making IT simple, secure and reliable. My day-to-day covers Microsoft 365 and Entra ID administration, MFA and Conditional Access, hybrid Active Directory, VMware virtualisation, backup and disaster recovery, and endpoint security. I started in hands-on IT support and surveillance systems, and grew into cloud and identity management. Along the way I picked up automation with Power Automate and PowerShell to cut down manual work.</p>
     <div class="stats">
-      <!-- EDIT: change the numbers -->
-      <div class="stat"><b>5+</b><span>Years experience</span></div>
-      <div class="stat"><b>30+</b><span>Projects done</span></div>
-      <div class="stat"><b>15+</b><span>Tools mastered</span></div>
-      <div class="stat"><b>10+</b><span>Happy clients</span></div>
+      <div class="stat"><b>6+</b><span>Years in IT</span></div>
+      <div class="stat"><b>130+</b><span>M365 accounts managed</span></div>
+      <div class="stat"><b>1200+</b><span>Desktops supported</span></div>
+      <div class="stat"><b>99.9%</b><span>Uptime maintained</span></div>
     </div>
   </div>
 </section>
@@ -174,95 +183,164 @@
     <span class="tag" style="background:#e0edff;color:var(--blue)">Experience</span>
     <h2>Where I've worked</h2>
     <div class="timeline">
-      <!-- EDIT: one block per job. Copy a <div class="job"> block to add more. -->
       <div class="job">
-        <span class="when">2023 – Present</span>
-        <h3>Your Current Role</h3>
-        <p class="co">Company Name · City</p>
+        <span class="when">Mar 2022 – Present</span>
+        <h3>System Engineer</h3>
+        <p class="co">ProVal Technologies Pvt Ltd · Noida (Hybrid)</p>
         <ul>
-          <li>Main responsibility or achievement</li>
-          <li>Another thing you are proud of (with a number if possible)</li>
+          <li>Manage 130+ Microsoft 365 accounts: onboarding/offboarding, license audits, MFA enforcement and Conditional Access policies.</li>
+          <li>Administer Entra ID (Azure AD) for provisioning, SSO setup and Intune policy deployment; configure Exchange Online rules, mailboxes and security policies.</li>
+          <li>Cut Teams and Microsoft 365 license costs by 10% through monthly license audits.</li>
+          <li>Run VMware ESXi &amp; vCenter, Veeam backup/restore tests, Hetzner Cloud snapshots and pfSense firewall updates for disaster readiness.</li>
+          <li>Protect endpoints with Bitdefender and Microsoft Defender; run vulnerability scans with Zenmap.</li>
+          <li>Keep infrastructure at 99.9% uptime with Uptime Robot monitoring; manage Tailscale VPN access.</li>
+          <li>Automate recurring tasks with Power Automate and PowerShell; handle tickets in Autotask, HaloPSA and ConnectWise Manage.</li>
         </ul>
       </div>
       <div class="job">
-        <span class="when">2020 – 2023</span>
-        <h3>Previous Role</h3>
-        <p class="co">Company Name · City</p>
+        <span class="when">Mar 2019 – Mar 2022</span>
+        <h3>IT Support</h3>
+        <p class="co">Core Integra Consulting Services · Client: TCS iON (Digital Assessment) · New Delhi</p>
         <ul>
-          <li>Main responsibility or achievement</li>
-          <li>Another thing you are proud of</li>
+          <li>Delivered secure LAN and system support for major online exams: IIT-GATE, SSC, Railways and IBPS.</li>
+          <li>Managed and maintained 1200+ desktop systems, including OS installs and hardware/software troubleshooting.</li>
+          <li>Installed IP cameras with secure local backup for exam surveillance; coordinated vendors and technical inventory.</li>
         </ul>
       </div>
       <div class="job">
-        <span class="when">2018 – 2020</span>
-        <h3>First Role</h3>
-        <p class="co">Company Name · City</p>
+        <span class="when">Dec 2018 – Feb 2019</span>
+        <h3>Technical Support Engineer</h3>
+        <p class="co">Digital India Security Products Pvt Ltd · Noida</p>
         <ul>
-          <li>What you learned and did here</li>
+          <li>Installed and maintained systems and IP surveillance cameras at the PNB Data Center.</li>
+          <li>Managed biometric devices for access control and attendance, and resolved camera and device issues.</li>
         </ul>
+      </div>
+    </div>
+
+    <h3 class="sub">🎓 Education</h3>
+    <div class="timeline">
+      <div class="job">
+        <span class="when">2015 – 2018</span>
+        <h3>BSc in Information Technology</h3>
+        <p class="co">Amity University (Distance Learning) · Noida</p>
+      </div>
+      <div class="job">
+        <span class="when">2017 – 2018</span>
+        <h3>Diploma in Hardware &amp; Networking</h3>
+        <p class="co">Jetking</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ TOOLS ============ -->
+<!-- ============ SKILLS / TOOLS ============ -->
 <section id="tools">
   <div class="wrap">
-    <span class="tag" style="background:#dcf8e6;color:#16a34a">Tools & skills</span>
+    <span class="tag" style="background:#dcf8e6;color:#16a34a">Tools &amp; skills</span>
     <h2>Tools I work with</h2>
     <div class="tools">
-      <!-- EDIT: change the group names and tools to your own -->
       <div class="group g1">
-        <h3>🛠️ Main tools</h3>
-        <div class="chips"><span class="chip">Tool 1</span><span class="chip">Tool 2</span><span class="chip">Tool 3</span><span class="chip">Tool 4</span></div>
+        <h3>☁️ Microsoft 365 &amp; Endpoint</h3>
+        <div class="chips"><span class="chip">Exchange Online</span><span class="chip">SharePoint</span><span class="chip">OneDrive</span><span class="chip">Teams</span><span class="chip">Intune (MDM/MAM)</span><span class="chip">Microsoft Defender</span></div>
       </div>
       <div class="group g2">
-        <h3>💻 Software</h3>
-        <div class="chips"><span class="chip">MS Excel</span><span class="chip">MS Office</span><span class="chip">Google Workspace</span></div>
+        <h3>🔐 Cloud &amp; Identity</h3>
+        <div class="chips"><span class="chip">Entra ID (Azure AD)</span><span class="chip">IAM</span><span class="chip">MFA</span><span class="chip">Conditional Access</span><span class="chip">RBAC</span><span class="chip">SSO</span><span class="chip">Hybrid AD</span></div>
       </div>
       <div class="group g3">
-        <h3>☁️ Platforms</h3>
-        <div class="chips"><span class="chip">GitHub</span><span class="chip">Platform 2</span><span class="chip">Platform 3</span></div>
+        <h3>🖥️ Servers &amp; Virtualisation</h3>
+        <div class="chips"><span class="chip">Windows Server 2016/2019/2022</span><span class="chip">Active Directory</span><span class="chip">DNS / DHCP / WDS</span><span class="chip">VMware ESXi</span><span class="chip">vCenter</span><span class="chip">Veeam</span><span class="chip">Hetzner Cloud</span></div>
       </div>
       <div class="group g4">
-        <h3>🤝 Soft skills</h3>
-        <div class="chips"><span class="chip">Communication</span><span class="chip">Problem solving</span><span class="chip">Teamwork</span></div>
+        <h3>⚡ Automation &amp; Reporting</h3>
+        <div class="chips"><span class="chip">Power Automate</span><span class="chip">Copilot Studio</span><span class="chip">PowerShell</span><span class="chip">Power BI</span></div>
+      </div>
+      <div class="group g2">
+        <h3>🛡️ Network &amp; Security</h3>
+        <div class="chips"><span class="chip">pfSense</span><span class="chip">Tailscale VPN</span><span class="chip">Bitdefender</span><span class="chip">Zenmap</span><span class="chip">Uptime Robot</span><span class="chip">ConnectWise RMM</span></div>
+      </div>
+      <div class="group g1">
+        <h3>🎫 IT Service Management</h3>
+        <div class="chips"><span class="chip">ConnectWise Manage</span><span class="chip">Autotask</span><span class="chip">HaloPSA</span><span class="chip">Procurement</span><span class="chip">Vendor coordination</span><span class="chip">Documentation</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ PROJECTS ============ -->
-<section id="projects" style="background:#fff">
+<!-- ============ HIGHLIGHTS ============ -->
+<section id="highlights" style="background:#fff">
   <div class="wrap">
     <span class="tag" style="background:#fff1c9;color:#c27c00">My work</span>
-    <h2>Things I've worked on</h2>
+    <h2>Highlights</h2>
     <div class="projects">
-      <!-- EDIT: one card per project. Change the emoji, title, text and link. -->
       <div class="card">
-        <div class="top" style="background:#ffe0ea">🚀</div>
+        <div class="top" style="background:#ffe0ea">💰</div>
         <div class="body">
-          <h3>Project One</h3>
-          <p>Short description: what the problem was, what you did, and the result.</p>
-          <a href="#" class="more">View project →</a>
+          <h3>10% license cost savings</h3>
+          <p>Ran monthly Microsoft 365 and Teams license audits, reclaiming unused licenses and cutting costs by 10%.</p>
         </div>
       </div>
       <div class="card">
-        <div class="top" style="background:#e0edff">📊</div>
+        <div class="top" style="background:#e0edff">🔐</div>
         <div class="body">
-          <h3>Project Two</h3>
-          <p>Short description: what the problem was, what you did, and the result.</p>
-          <a href="#" class="more">View project →</a>
+          <h3>Secure identity for 130+ users</h3>
+          <p>Rolled out MFA, Conditional Access and SSO through Entra ID, with Intune policies to keep company devices compliant.</p>
         </div>
       </div>
       <div class="card">
-        <div class="top" style="background:#dcf8e6">⚙️</div>
+        <div class="top" style="background:#dcf8e6">🛟</div>
         <div class="body">
-          <h3>Project Three</h3>
-          <p>Short description: what the problem was, what you did, and the result.</p>
-          <a href="#" class="more">View project →</a>
+          <h3>Backup &amp; disaster readiness</h3>
+          <p>Regular Veeam restore tests, VM recovery and Hetzner Cloud snapshots, with 99.9% uptime tracked through Uptime Robot.</p>
         </div>
       </div>
+      <div class="card">
+        <div class="top" style="background:#fff1c9">🤖</div>
+        <div class="body">
+          <h3>Automation with Power Automate</h3>
+          <p>Built flows for birthday and anniversary notifications and surveys, plus PowerShell scripts, to reduce manual workload.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="top" style="background:#efe5ff">📝</div>
+        <div class="body">
+          <h3>National online exams</h3>
+          <p>Kept 1200+ systems and secure LANs running for high-stakes exams like IIT-GATE, SSC, Railways and IBPS with TCS iON.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="top" style="background:#ffe0ea">🧹</div>
+        <div class="body">
+          <h3>Secure decommissioning</h3>
+          <p>Retired legacy servers and zeroed hard drives so that no company data was left behind.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS & AWARDS ============ -->
+<section id="certifications">
+  <div class="wrap">
+    <span class="tag" style="background:#efe5ff;color:var(--purple)">Certifications</span>
+    <h2>Certifications &amp; awards</h2>
+    <div class="certs">
+      <div class="cert"><span class="ic">🏅</span><div><b>Microsoft Azure Fundamentals (AZ-900)</b><small>Microsoft · Mar 2025</small></div></div>
+      <div class="cert"><span class="ic">🏅</span><div><b>Microsoft 365 Fundamentals (MS-900)</b><small>Microsoft · Jan 2025</small></div></div>
+      <div class="cert"><span class="ic">🏅</span><div><b>ConnectWise RMM Certified Professional</b><small>ConnectWise · Aug 2025</small></div></div>
+      <div class="cert"><span class="ic">🏅</span><div><b>ConnectWise RMM Certified Expert</b><small>ConnectWise · Jan 2025</small></div></div>
+      <div class="cert"><span class="ic">📘</span><div><b>Intune Administrator course</b><small>Udemy · Feb 2025</small></div></div>
+      <div class="cert"><span class="ic">📘</span><div><b>Azure Administrator Associate course</b><small>Udemy · Nov 2023</small></div></div>
+      <div class="cert"><span class="ic">🏆</span><div><b>Growth Award</b><small>ProVal Technologies · Jun 2023</small></div></div>
+      <div class="cert"><span class="ic">🏆</span><div><b>TCS Gems Award</b><small>TCS Project Recognition · Jul 2020</small></div></div>
+    </div>
+
+    <div class="strengths">
+      <div class="strength g1"><h3>🚀 Quick learner</h3><p>Picks up new tools, platforms and workflows fast.</p></div>
+      <div class="strength g2"><h3>💡 Tech enthusiast</h3><p>Loves exploring new technology to improve systems and processes.</p></div>
+      <div class="strength g3"><h3>⏰ Punctual &amp; reliable</h3><p>Meets deadlines and owns every responsibility.</p></div>
+      <div class="strength g4"><h3>🗣️ Languages</h3><p>Hindi (native) · English (proficient)</p></div>
     </div>
   </div>
 </section>
@@ -272,19 +350,18 @@
   <div class="wrap">
     <div class="contact-box">
       <h2>Let's work together!</h2>
-      <p>Have a project or an opportunity? I'd love to hear from you.</p>
+      <p>Looking for a System Engineer for Microsoft 365, Azure or IT infrastructure? I'd love to hear from you.</p>
       <div class="contact-links">
-        <!-- EDIT: put your real email and links -->
-        <a href="mailto:youremail@example.com">✉️ Email me</a>
-        <a href="https://www.linkedin.com/in/your-profile" target="_blank">💼 LinkedIn</a>
-        <a href="https://github.com/your-username" target="_blank">🐙 GitHub</a>
+        <a href="mailto:sumitjha193@gmail.com">✉️ sumitjha193@gmail.com</a>
+        <a href="https://www.linkedin.com/in/sumit-kumar-jha" target="_blank" rel="noopener">💼 LinkedIn</a>
+        <a href="https://github.com/sumitjha193" target="_blank" rel="noopener">🐙 GitHub</a>
       </div>
     </div>
   </div>
 </section>
 
 <footer>
-  © <span id="year"></span> Sumit Jha · Made with ❤️ and hosted on GitHub Pages
+  © <span id="year"></span> Sumit Kumar Jha · New Delhi, India · Hosted on GitHub Pages
 </footer>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
